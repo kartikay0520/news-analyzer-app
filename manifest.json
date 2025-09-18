@@ -1,0 +1,16 @@
+{
+  "short_name": "News Analyzer",
+  "name": "News Authenticity Analyzer",
+  "description": "An AI-powered application to analyze news articles for authenticity, manipulation, key insights, and potential impacts.",
+  "icons": [
+    {
+      "src": "https://www.gstatic.com/devrel-devsite/prod/vbd475c4c99387e071746f3d45395e5414f55b1f237144e579a3285915e340a43/web/images/lockup.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a"
+}

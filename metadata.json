@@ -1,0 +1,5 @@
+{
+  "name": "Copy of News Authenticity Analyzer",
+  "description": "An AI-powered application to analyze news articles for authenticity, manipulation, key insights, and potential impacts. Paste a news article to get a detailed breakdown.",
+  "requestFramePermissions": []
+}
