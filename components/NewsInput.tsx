@@ -17,13 +17,13 @@ export const NewsInput: React.FC<NewsInputProps> = ({ onAnalyze, isLoading }) =>
   return (
     <form onSubmit={handleSubmit} className="space-y-4">
       <label htmlFor="news-article" className="block text-sm font-medium text-slate-300">
-        Paste the news article text below:
+        Paste a news article to see the ML model in action:
       </label>
       <textarea
         id="news-article"
         rows={12}
         className="w-full p-4 bg-slate-800 border border-slate-600 rounded-lg focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500 transition-shadow duration-200 placeholder-slate-500 text-slate-200"
-        placeholder="Start by pasting a news article here..."
+        placeholder="Paste a news article here to test the AI's analytical capabilities..."
         value={text}
         onChange={(e) => setText(e.target.value)}
         disabled={isLoading}

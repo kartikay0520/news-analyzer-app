@@ -15,11 +15,11 @@ export const Header: React.FC = () => {
       <div className="flex justify-center items-center gap-4 mb-2">
         <BrainIcon />
         <h1 className="text-4xl sm:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-indigo-500">
-          News Authenticity Analyzer
+          ML Project: News Authenticity Analyzer
         </h1>
       </div>
       <p className="text-slate-400 mt-2 text-lg">
-        Leverage AI to uncover the truth behind the headlines.
+        A showcase of applying Large Language Models for complex text analysis.
       </p>
     </header>
   );
